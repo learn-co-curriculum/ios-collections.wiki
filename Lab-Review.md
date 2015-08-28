@@ -9,4 +9,7 @@
 -(void)cancelCountdown;
 -(NSTimeInterval)pauseCountdown;
 
+
+return self;
+
 ```
